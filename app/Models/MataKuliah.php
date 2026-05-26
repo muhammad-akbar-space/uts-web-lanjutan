@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class MataKuliah extends Model
+{
+    use HasFactory;
+
+    protected $fillable = ['kode_mk', 'nama_mk', 'sks'];
+
+    public function mahasiswas()
+    {
+        return $this->belongsToMany(Mahasiswa::class, 'nilais', 'mata_kuliah_id', 'mahasiswa_id')
+            ->withPivot('angka')
+            ->withTimestamps();
+    }
+}
