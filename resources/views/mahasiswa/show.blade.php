@@ -137,7 +137,7 @@ $genderLabel = "Perempuan";
                         @foreach($mahasiswa->mataKuliahs as $i => $mk)
                         @php
                         $angka = $mk->pivot->angka;
-                        $huruf = \App\Http\Controllers\MahasiswaController::angkaKeHuruf($angka);
+                        $huruf = $mahasiswa->angkaKeHuruf($angka);
                         $hColor = match($huruf) {
                         'A' => '#2d7a4f',
                         'B' => '#1d6fa5',

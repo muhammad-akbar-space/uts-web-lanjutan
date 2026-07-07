@@ -73,7 +73,6 @@
         padding-top: 20px;
     }
 
-    /* CSS dasar untuk bintang melayang */
     .floating-star {
         position: absolute;
         color: rgba(143, 162, 149, 0.2);
@@ -83,7 +82,6 @@
         animation: bintangGerak 7s infinite ease-in-out;
     }
 
-    /* Sebaran posisi, ukuran, dan delay animasi tiap bintang */
     .b1 {
         top: 5%;
         left: 3%;

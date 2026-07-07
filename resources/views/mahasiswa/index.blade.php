@@ -113,7 +113,7 @@
         animation-duration: 8s;
     }
 
-    /* logo topi */
+
     .ak2 {
         top: 42%;
         left: 6%;
@@ -122,7 +122,6 @@
         animation-duration: 11s;
     }
 
-    /* logo buku */
     .ak3 {
         bottom: 15%;
         left: 5%;
@@ -131,7 +130,7 @@
         animation-duration: 9s;
     }
 
-    /* logo pena */
+
 
     .ak4 {
         top: 12%;
@@ -141,7 +140,7 @@
         animation-duration: 10s;
     }
 
-    /* User/Siswa Kanan */
+
     .ak5 {
         top: 48%;
         right: 7%;
@@ -150,7 +149,6 @@
         animation-duration: 8.5s;
     }
 
-    /* ID Card Kanan */
     .ak6 {
         bottom: 18%;
         right: 4%;
@@ -159,7 +157,7 @@
         animation-duration: 12s;
     }
 
-    /* Wisuda Kanan */
+
     @keyframes melayangAkademik {
         0% {
             transform: translateY(0) translateX(0) rotate(0deg);
@@ -209,13 +207,11 @@
         color: #2f3e46 !important;
     }
 
-    /* Memastikan card tabel di depan background */
     .card,
     .table-responsive {
         position: relative;
         z-index: 1;
         background: rgba(255, 255, 255, 0.95);
-        /* Biar teks tabel gak ketabrak ikon belakang */
     }
 </style>
 
